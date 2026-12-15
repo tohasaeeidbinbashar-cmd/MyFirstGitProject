@@ -2,7 +2,7 @@
 
 int main()
 {
-    printf("Hello Git!\n");
+    printf("Hello from conflict-demo!\n");
     printf("Learning Git Pull!\n");
 
     int a = 10;
